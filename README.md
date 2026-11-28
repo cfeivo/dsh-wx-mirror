@@ -50,6 +50,8 @@ Do not let `dsh-im` poll the same WeChat account at the same time; clear its acc
 | `dshHome` | `$DSH_HOME` or `~/.dsh` | DSH data home. Storage, credentials and state files are derived from it. |
 | `dataDir` | `<dshHome>/weixin` | Override where `mirror-status.json` / `mirror-state.json` are written. |
 | `weixinApiPath` | auto | Path to `dsh-im`'s `weixin-api.mjs` helper. Auto-detected under `<dshHome>/profiles/web`. |
+| `wrapEnabled` | `true` | Apply the WeChat layout v10 line wrapper to outgoing text. |
+| `wrapWidth` | `40` | Target line width in half-width units (40 = 20 full-width Chinese characters). |
 
 The iLink token is read from DSH credentials or the environment. It is never written into the package, README, status file or logs. With no explicit `allowedUsers`, the first accepted sender is remembered (trust-on-first-use) and only that sender is accepted afterwards.
 

@@ -53,6 +53,8 @@ profile 中注册 bundle patch（使用全新 id，避免与 dsh-im 冲突）：
 | `dshHome` | `$DSH_HOME` 或 `~/.dsh` | DSH 数据目录，凭据、存储与状态文件都从它推导。 |
 | `dataDir` | `<dshHome>/weixin` | 覆盖 `mirror-status.json` / `mirror-state.json` 的写入目录。 |
 | `weixinApiPath` | 自动探测 | `dsh-im` 的 `weixin-api.mjs` 路径，默认在 `<dshHome>/profiles/web` 下查找。 |
+| `wrapEnabled` | `true` | 是否对发出的文本应用微信排版 v10 折行。 |
+| `wrapWidth` | `40` | 目标行宽（半角单位，40 = 20 个汉字宽）。 |
 
 Token 只在运行时从凭据或环境变量读取，绝不写入包、README、状态文件或日志。
 
@@ -60,7 +62,7 @@ Token 只在运行时从凭据或环境变量读取，绝不写入包、README�
 
 图片会复用 `dsh-im` 的解密逻辑下载并调用 `attachments.saveImage` 保存；文件与视频调用 `attachments.saveFile` 存入同一个会话；语音转写按文本处理。超过 25 MiB 的媒体会被拒绝。
 
-回复发出前会去掉 Markdown 标记，让微信显示的内容和网页一致；长文本按换行切分为不超过 1600 字的片段。
+回复发出前会去掉 Markdown 标记，让微信显示的内容和网页一致；随后按微信排版 v10 规则折行（每行填满 20 个汉字宽，行首标点回吸），与独立推送脚本 `wx_push.py` 的输出一致；长文本按换行切分为不超过 1600 字的片段。
 
 ## 隐私与安全
 

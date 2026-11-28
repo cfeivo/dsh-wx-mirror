@@ -1,6 +1,6 @@
 {
   "name": "dsh-wx-mirror",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Single-line WeChat iLink mirror for DSH Web: text, voice transcripts, images, files and video flow through the current web session, with no model selection.",
   "type": "module",
   "main": "./index.js",
