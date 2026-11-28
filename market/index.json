@@ -1,19 +1,78 @@
 {
+  "format": 1,
+  "title": {
+    "en": "cfeivo DSH mirrors",
+    "zh": "cfeivo DSH 镜像插件源"
+  },
+  "description": {
+    "en": "Single-line Telegram and WeChat mirrors for the current DSH Web conversation.",
+    "zh": "把 Telegram 与微信接入 DSH 网页当前会话的单线镜像插件。"
+  },
+  "metadata": {
+    "categories": {
+      "channels": {
+        "title": {
+          "en": "Channels",
+          "zh": "消息通道"
+        }
+      }
+    },
+    "labels": {
+      "telegram": {
+        "title": "Telegram"
+      },
+      "wechat": {
+        "title": {
+          "en": "WeChat",
+          "zh": "微信"
+        }
+      },
+      "mirror": {
+        "title": {
+          "en": "Single-line mirror",
+          "zh": "单线镜像"
+        }
+      }
+    }
+  },
   "plugins": [
     {
       "name": "dsh-wx-mirror",
-      "version": "1.0.0",
+      "title": {
+        "en": "WeChat Mirror",
+        "zh": "微信单线镜像"
+      },
+      "description": {
+        "en": "Bridges WeChat iLink to the current DSH Web conversation: text, voice transcription, images, files and video. No separate sessions or model selection.",
+        "zh": "把微信 iLink 与 DSH 网页当前会话互通：文本、语音转写、图片、文件和视频。不自建会话、不选模型。"
+      },
+      "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAChElEQVR42u3dPW7CQBSFUbaRvXmBWV2KlGmI6NJEQjAz783c8yRKDPJ3bP6MfbsZY4wxxgTOx+d1txYODTv6Zq0GxYZCdBhEh0F4EESHQXgQxIdAeBCEB0F8CIQHQXwIxIdAfAjEh0B8CMSHQHwIxA9HIE4wAlGCEYgRjECEcATdVsZjADg4/oiBYKP4KwaChgAqBoAG8TsMBAUAOg4AC+LvMBAEx4dgEoAdJxpAevx4BOLvh6AdgJMmCoD44QjE3xeBrd9e4G7rtxcAAAC7fy8DO2/9OywPgEVH73Ra3rEAOh++BcACBB0AjF521XMFwB4gD8DMN1cdARz3PqDbR0CfAhYC8NNv+E/EAAAAwJPz9fMNwMkAHoHfvcUC2BXBiOhdMQBQFL4LBACKw1dD8AeQJuGrIADQMP5KBP782TT+KgTxf/3uHB8C8acjiD37x07xZyJoc/4f8WsQxJ0ACoDGAFYg2Dn+DARxLwEABAM4If5oBAC8sOIr738kgF12/3+fc8X94wG8i2f0Cl95/1IAHb4NHHG2cHuA4sPCX4k/6nFGvvnq8B5gBILWAGY8lk8BmwCY9VgANAOw+lh6ABr8Rfw/ACu+awCg+AQR1dfzAaAZgIqb+A1OFAXAhlu/vYCtHwAAIIiPf9LlYf3+D4H4LhJ9OfzLVcIvACC47P7TAXSFEHXxSBCaffOXjmA2hGcfI+7i0SdjeGX50ZeQ3w3ILGRt4wOwZm/TGgAEayC0jQ9Bn5eXW+UIdeCl4iEQHwLxIRAfAvEhEB8C8SEQHwLxIRAfAvEhEB8C8UEQHgLxQRAeBOEhEB8E4WEQHQThkzGoEojB2g9CYa0eCsVaMMYYEzi/9usiCYF00bUAAAAASUVORK5CYII=",
+      "author": "cfeivo",
+      "homepage": "https://github.com/fcen27/dsh-wx-mirror#readme",
       "repository": {
-        "type": "git",
         "url": "https://github.com/fcen27/dsh-wx-mirror"
       },
-      "engines": {
-        "node": ">=22"
+      "metadata": {
+        "category": "channels",
+        "labels": [
+          "wechat",
+          "mirror"
+        ]
       },
-      "source": {
-        "url": "https://github.com/fcen27/dsh-wx-mirror/releases/download/v1.0.0/dsh-wx-mirror-1.0.0.tgz",
-        "commit": "3af07e47b69098ab48104c6ece019f5fb8f3511e"
-      }
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1795845196,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/fcen27/dsh-wx-mirror",
+            "commit": "3af07e47b69098ab48104c6ece019f5fb8f3511e"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        }
+      ]
     }
   ]
 }
