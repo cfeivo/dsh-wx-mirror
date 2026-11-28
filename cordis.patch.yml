@@ -1,0 +1,5 @@
+# dsh-wx-mirror bundle patch
+# Use a fresh id so this plugin's config is independent of dsh-im.
+- insert:
+    - id: weixin-mirror
+      name: "dsh-wx-mirror"
