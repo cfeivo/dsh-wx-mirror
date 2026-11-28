@@ -61,12 +61,12 @@
       },
       "versions": [
         {
-          "version": "1.0.0",
-          "publishTimestamp": 1795845196,
+          "version": "1.0.1",
+          "publishTimestamp": 1795848451,
           "source": {
             "type": "git",
             "url": "https://github.com/fcen27/dsh-wx-mirror",
-            "commit": "3af07e47b69098ab48104c6ece019f5fb8f3511e"
+            "commit": "0afaf92e22ecae7ee89f45b9a390a81951b1d150"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.5"
