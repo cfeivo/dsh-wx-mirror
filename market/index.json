@@ -48,9 +48,9 @@
       },
       "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAChElEQVR42u3dPW7CQBSFUbaRvXmBWV2KlGmI6NJEQjAz783c8yRKDPJ3bP6MfbsZY4wxxgTOx+d1txYODTv6Zq0GxYZCdBhEh0F4EESHQXgQxIdAeBCEB0F8CIQHQXwIxIdAfAjEh0B8CMSHQHwIxA9HIE4wAlGCEYgRjECEcATdVsZjADg4/oiBYKP4KwaChgAqBoAG8TsMBAUAOg4AC+LvMBAEx4dgEoAdJxpAevx4BOLvh6AdgJMmCoD44QjE3xeBrd9e4G7rtxcAAAC7fy8DO2/9OywPgEVH73Ra3rEAOh++BcACBB0AjF521XMFwB4gD8DMN1cdARz3PqDbR0CfAhYC8NNv+E/EAAAAwJPz9fMNwMkAHoHfvcUC2BXBiOhdMQBQFL4LBACKw1dD8AeQJuGrIADQMP5KBP782TT+KgTxf/3uHB8C8acjiD37x07xZyJoc/4f8WsQxJ0ACoDGAFYg2Dn+DARxLwEABAM4If5oBAC8sOIr738kgF12/3+fc8X94wG8i2f0Cl95/1IAHb4NHHG2cHuA4sPCX4k/6nFGvvnq8B5gBILWAGY8lk8BmwCY9VgANAOw+lh6ABr8Rfw/ACu+awCg+AQR1dfzAaAZgIqb+A1OFAXAhlu/vYCtHwAAIIiPf9LlYf3+D4H4LhJ9OfzLVcIvACC47P7TAXSFEHXxSBCaffOXjmA2hGcfI+7i0SdjeGX50ZeQ3w3ILGRt4wOwZm/TGgAEayC0jQ9Bn5eXW+UIdeCl4iEQHwLxIRAfAvEhEB8C8SEQHwLxIRAfAvEhEB8C8UEQHgLxQRAeBOEhEB8E4WEQHQThkzGoEojB2g9CYa0eCsVaMMYYEzi/9usiCYF00bUAAAAASUVORK5CYII=",
       "author": "cfeivo",
-      "homepage": "https://github.com/fcen27/dsh-wx-mirror#readme",
+      "homepage": "https://github.com/cfeivo/dsh-wx-mirror#readme",
       "repository": {
-        "url": "https://github.com/fcen27/dsh-wx-mirror"
+        "url": "https://github.com/cfeivo/dsh-wx-mirror"
       },
       "metadata": {
         "category": "channels",
@@ -65,7 +65,7 @@
           "publishTimestamp": 1795848451,
           "source": {
             "type": "git",
-            "url": "https://github.com/fcen27/dsh-wx-mirror",
+            "url": "https://github.com/cfeivo/dsh-wx-mirror",
             "commit": "0afaf92e22ecae7ee89f45b9a390a81951b1d150"
           },
           "engines": {
